@@ -8,7 +8,8 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src import config as cfg  # noqa: E402
 from src.data import load_application, load_split, make_test_ids  # noqa: E402
-from src.evaluation import best_f1_threshold, score_predictions  # noqa: E402
+from src.evaluation import (METRICS, best_f1_threshold, comparison_table,  # noqa: E402
+                            highlight_best, score_predictions)  # noqa: E402
 from src.preprocessing import ApplicationCleaner, make_preprocessor  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not cfg.TRAIN_CSV.exists(), reason="data/ içinde CSV yok")
@@ -70,3 +71,19 @@ def test_threshold_uses_probability_scale():
     t = best_f1_threshold(y, p)
     assert t == pytest.approx(0.4)
     assert score_predictions(y, p, t)["f1"] == 1.0
+
+
+def test_highlight_best_needs_gap_larger_than_std():
+    def result(name, mean, std):
+        return {"name": name, "n_features": 1, "train_pr_auc": mean, "fit_seconds": 1.0,
+                "mean": dict.fromkeys(METRICS, mean), "std": dict.fromkeys(METRICS, std)}
+
+    def bold_cells(best_std):
+        results = [result("a", 0.20, 0.001), result("b", 0.25, best_std)]
+        test = {r["name"]: r["mean"] for r in results}
+        styler = highlight_best(comparison_table(results, test))
+        styler._compute()
+        return {(styler.index[i], styler.columns[j]) for (i, j), css in styler.ctx.items() if css}
+
+    assert bold_cells(0.06) == set()
+    assert bold_cells(0.04) == {("b", c) for c in ["ÇD PR-AUC", "ÇD ROC-AUC", "ÇD Recall", "ÇD F1"]}

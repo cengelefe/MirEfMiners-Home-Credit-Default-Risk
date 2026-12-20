@@ -9,7 +9,7 @@ FET445 Veri Madenciliği final projesi. **Soru:** Başvuru anında bilinen bilgi
 | Üye | Öznitelik seçimi | Modeller |
 |---|---|---|
 | Efe Çengel | Filtre (ANOVA F, karşılıklı bilgi) | Kukla, lojistik regresyon, karar ağacı, HistGradientBoosting, ExtraTrees |
-| Miraç Başaran | Gömülü (ağaç önemi) | Kukla, naive Bayes / k-NN, karar ağacı, rastgele orman, AdaBoost / bagging |
+| Miraç Başaran | Gömülü (ağaç önemi) | Kukla, naive Bayes, karar ağacı, rastgele orman, AdaBoost |
 
 ## Klasörler
 

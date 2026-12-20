@@ -83,7 +83,7 @@ def evaluate_cv(name, pipeline, X, y, n_jobs=1):
 
 def comparison_table(results, test_scores=None):
     """Not defterlerinin sonundaki zorunlu karşılaştırma tablosu (biçimlendirilmemiş)."""
-    test_scores, rows = test_scores or {}, []
+    results, test_scores, rows = list(results), test_scores or {}, []
     for r in results:
         row = {"Model": r["name"], "Öznitelik sayısı": r["n_features"]}
         for m in METRICS:
@@ -95,18 +95,28 @@ def comparison_table(results, test_scores=None):
             row[f"Test {METRIC_LABELS[m]}"] = "–" if score is None else f"{score:.3f}"
         row["Eğitim süresi (sn)"] = round(r["fit_seconds"], 1)
         rows.append(row)
-    return pd.DataFrame(rows).set_index("Model")
+    table = pd.DataFrame(rows).set_index("Model")
+    # Yuvarlanmamış ÇD değerleri; highlight_best farkları bunlarla hesaplar.
+    table.attrs["cv"] = {f"ÇD {METRIC_LABELS[m]}": {k: {r["name"]: r[k][m] for r in results}
+                                                   for k in ("mean", "std")} for m in METRICS}
+    return table
 
 
 def highlight_best(table):
-    """Her ölçütün en iyi değerini kalın yazar."""
-    cols = [c for c in table.columns if c.startswith(("ÇD ", "Test "))]
+    """En iyi ÇD ortalamasını, ikinciyle farkı kendi standart sapmasından büyükse kalın yazar.
+
+    Fark daha küçükse sütunda kalın değer olmaz. Test sütunlarında standart sapma
+    bulunmadığı için kalın kullanılmaz. `table`, comparison_table çıktısı olmalıdır.
+    """
+    cv = table.attrs["cv"]
 
     def bold(col):
-        values = pd.to_numeric(col.str.split(" ").str[0], errors="coerce")
-        return ["font-weight: bold" if v == values.max() else "" for v in values]
+        means, stds = (pd.Series(cv[col.name][k])[col.index] for k in ("mean", "std"))
+        best = means.idxmax()
+        clear = means[best] - means.drop(best).max() > stds[best]
+        return ["font-weight: bold" if clear and name == best else "" for name in col.index]
 
-    return table.style.apply(bold, subset=cols).format(precision=3)
+    return table.style.apply(bold, subset=[c for c in table.columns if c in cv]).format(precision=3)
 
 
 def group_error_rates(y_true, proba, threshold, groups):
