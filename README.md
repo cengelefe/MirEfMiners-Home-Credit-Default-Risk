@@ -36,7 +36,7 @@ FET445 Veri Madenciliği final projesi. **Soru:** Başvuru anında bilinen bilgi
 3. Ortak kodu denetleyin: `python -m pytest -q`
 4. Not defterlerini bu sırayla çalıştırın (`jupyter lab`):
    1. `notebooks/01_eda.ipynb`
-   2. `notebooks/02_efe_modeling.ipynb`
+   2. `notebooks/02_efe_modeling.ipynb` (12 çekirdekte yaklaşık 1 saat)
    3. `notebooks/03_mirac_modeling.ipynb`
 
 `splits/test_ids.txt` hazır gelir, yeniden üretmeniz gerekmez. Aynı dosyayı üretmek için: `python -m src.data`
