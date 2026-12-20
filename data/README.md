@@ -1,0 +1,7 @@
+# Veri klasörü
+
+Bu klasördeki veri dosyaları git'e eklenmez. Kaggle hesabınızla
+[Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk/data)
+sayfasında yarışma kurallarını kabul edip şu dosyayı indirin ve buraya koyun:
+
+- `application_train.csv` (307.511 satır, 122 sütun)
