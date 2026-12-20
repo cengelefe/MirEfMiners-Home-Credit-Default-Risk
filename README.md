@@ -32,7 +32,7 @@ FET445 Veri Madenciliği final projesi. **Soru:** Başvuru anında bilinen bilgi
    pip install -r requirements.txt
    ```
 
-2. `data/README.md` içindeki adımlarla iki veri dosyasını `data/` klasörüne koyun.
+2. `data/README.md` içindeki adımlarla `application_train.csv` dosyasını `data/` klasörüne koyun.
 3. Ortak kodu denetleyin: `python -m pytest -q`
 4. Not defterlerini bu sırayla çalıştırın (`jupyter lab`):
    1. `notebooks/01_eda.ipynb`
