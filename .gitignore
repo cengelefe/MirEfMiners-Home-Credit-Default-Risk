@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Proje: veri ve model dosyalari asla commit edilmez
+data/*
+!data/README.md
+models/
+*.csv
+*.zip
+*.pkl
+*.joblib
+*.parquet
+.cache_sklearn/

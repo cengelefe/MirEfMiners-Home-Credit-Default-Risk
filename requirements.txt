@@ -1,0 +1,11 @@
+# Python 3.11+ (proje 3.13 ile denendi)
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+joblib==1.5.2
+matplotlib==3.10.7
+jupyterlab==4.6.4
+ipykernel==7.1.0
+nbconvert==7.17.2
+pytest==9.1.1
