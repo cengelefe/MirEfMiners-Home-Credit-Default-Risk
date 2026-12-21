@@ -6,7 +6,7 @@ Veri Madenciliği (FET445) final projesi · İstanbul Topkapı Üniversitesi · 
 
 Kredi geçmişi sınırlı bir başvuranı değerlendiren kurum, kişinin borcunu nasıl ödediğini çoğu zaman göremez. Bu projede 307.511 kredi başvurusu üzerinde yedi sınıflandırma modelini ve iki öznitelik seçim yöntemini aynı koşullarda karşılaştırdık.
 
-[Sunum videosu](https://youtu.be/b27PdgKttEo) · [Rapor](reports/MirEfMiners_FET445_ProjectReport.docx) · [Proje önerisi](MirEfMiners_FET445_ProjectOutline.pdf) · [Veri sözlüğü](reports/MirEfMiners_FET445_DataDictionary.md)
+[Sunum videosu](https://youtu.be/b27PdgKttEo) · [Rapor (PDF)](reports/MirEfMiners_FET445_ProjectReport.pdf) · [Proje önerisi](MirEfMiners_FET445_ProjectOutline.pdf) · [Veri sözlüğü](reports/MirEfMiners_FET445_DataDictionary.md)
 
 ## Sonuçlar
 
@@ -90,7 +90,8 @@ Süreler 12 çekirdekli Intel Core i5-13500H ve 16 GB RAM ile ölçüldü. Çık
 ├── splits/test_ids.txt                      Ortak test kümesinin kimlikleri
 ├── data/                                    Veri dosyaları (depoya eklenmez)
 ├── reports/
-│   ├── MirEfMiners_FET445_ProjectReport.docx     Proje raporu
+│   ├── MirEfMiners_FET445_ProjectReport.pdf      Proje raporu
+│   ├── MirEfMiners_FET445_ProjectReport.docx     Raporun Word hâli
 │   ├── MirEfMiners_FET445_DataDictionary.md      122 sütunluk veri sözlüğü
 │   ├── figures/                                  Grafikler
 │   └── results/                                  Model skorları (JSON)
