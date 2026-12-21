@@ -17,7 +17,7 @@ FET445 Veri Madenciliği final projesi. **Soru:** Başvuru anında bilinen bilgi
 |---|---|
 | `MirEfMiners_FET445_ProjectOutline.pdf` | Proje önerisi |
 | `reports/MirEfMiners_FET445_ProjectReport.docx` | Proje raporu |
-| `MirEfMiners_FET445_Presentation.mp4` | Sunum videosu |
+| `MirEfMiners_FET445_Presentation.mp4` | Sunum videosu ([YouTube](https://youtu.be/b27PdgKttEo)) |
 | `src/` | Ortak kod: veri yükleme, ön işleme, değerlendirme, grafik görünümü |
 | `splits/test_ids.txt` | Ortak test kümesinin kimlikleri (%20, katmanlı, `random_state=42`) |
 | `notebooks/` | Veri keşfi ve üyelerin modelleme defterleri |
