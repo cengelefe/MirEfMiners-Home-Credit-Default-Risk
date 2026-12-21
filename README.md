@@ -15,10 +15,13 @@ FET445 Veri Madenciliği final projesi. **Soru:** Başvuru anında bilinen bilgi
 
 | Yol | İçerik |
 |---|---|
+| `MirEfMiners_FET445_ProjectOutline.pdf` | Proje önerisi |
+| `reports/MirEfMiners_FET445_ProjectReport.docx` | Proje raporu |
+| `MirEfMiners_FET445_Presentation.mp4` | Sunum videosu ([YouTube](https://youtu.be/b27PdgKttEo)) |
 | `src/` | Ortak kod: veri yükleme, ön işleme, değerlendirme, grafik görünümü |
 | `splits/test_ids.txt` | Ortak test kümesinin kimlikleri (%20, katmanlı, `random_state=42`) |
 | `notebooks/` | Veri keşfi ve üyelerin modelleme defterleri |
-| `reports/` | Grafikler, sonuç dosyaları, veri sözlüğü ve rapor |
+| `reports/` | Rapor, grafikler, sonuç dosyaları ve veri sözlüğü |
 | `tests/` | Bölme ve sızıntı denetimleri |
 | `data/` | Veri dosyaları (git'e eklenmez) |
 
@@ -35,8 +38,8 @@ FET445 Veri Madenciliği final projesi. **Soru:** Başvuru anında bilinen bilgi
 2. `data/README.md` içindeki adımlarla `application_train.csv` dosyasını `data/` klasörüne koyun.
 3. Ortak kodu denetleyin: `python -m pytest -q`
 4. Not defterlerini bu sırayla çalıştırın (`jupyter lab`):
-   1. `notebooks/01_eda.ipynb`
-   2. `notebooks/02_efe_modeling.ipynb` (12 çekirdekte yaklaşık 1 saat)
-   3. `notebooks/03_mirac_modeling.ipynb`
+   1. `notebooks/EfeCengel_23040101060_MirEfMiners_FET445_1.ipynb`: veri keşfi (yaklaşık 1 dakika)
+   2. `notebooks/EfeCengel_23040101060_MirEfMiners_FET445_2.ipynb`: Efe'nin modelleri (12 çekirdekte yaklaşık 1 saat)
+   3. `notebooks/MiracBasaran_23040101051_MirEfMiners_FET445_1.ipynb`: Miraç'ın modelleri (yaklaşık 55 dakika)
 
 `splits/test_ids.txt` hazır gelir, yeniden üretmeniz gerekmez. Aynı dosyayı üretmek için: `python -m src.data`

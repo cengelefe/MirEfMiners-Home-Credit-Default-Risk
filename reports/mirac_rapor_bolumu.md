@@ -1,6 +1,6 @@
 ﻿# Miraç Başaran: rapor bölümleri
 
-Kaynak: `notebooks/03_mirac_modeling.ipynb` ve `reports/results/mirac.json`. Bütün sayılar defterin çıktılarından alındı. Ondalık ayırıcı virgül; ÇD değerleri 5 katın ortalaması ± standart sapması.
+Kaynak: `notebooks/MiracBasaran_23040101051_MirEfMiners_FET445_1.ipynb` ve `reports/results/mirac.json`. Bütün sayılar defterin çıktılarından alındı. Ondalık ayırıcı virgül; ÇD değerleri 5 katın ortalaması ± standart sapması.
 
 ## 2.1 Tarihler
 
@@ -8,7 +8,7 @@ Model geliştirme ve değerlendirme (hiperparametre ayarı, gömülü seçim, 5 
 
 ## 2.2 Katkı beyanı
 
-Miraç Başaran, `03_mirac_modeling.ipynb` defterini hazırladı. Defterde gömülü öznitelik seçimini (ExtraTrees önemiyle `SelectFromModel`), naive Bayes, karar ağacı, rastgele orman ve AdaBoost modellerinin hiperparametre ayarını ve 5 katlı ÇD değerlendirmesini, karar eşiği analizini, iki yöntemle öznitelik önemi analizini ve kendi modellerinin hata ve adalet incelemesini yaptı. Bu rapordaki 6.5, 7.2, 7.3, 9.1 (kendi satırları), 9.3 ve 10.1 bölümlerinin metinlerini yazdı. Ortak veri hazırlığı ve değerlendirme kodunu (`src/`) Efe Çengel'den hazır aldı.
+Miraç Başaran, `MiracBasaran_23040101051_MirEfMiners_FET445_1.ipynb` defterini hazırladı. Defterde gömülü öznitelik seçimini (ExtraTrees önemiyle `SelectFromModel`), naive Bayes, karar ağacı, rastgele orman ve AdaBoost modellerinin hiperparametre ayarını ve 5 katlı ÇD değerlendirmesini, karar eşiği analizini, iki yöntemle öznitelik önemi analizini ve kendi modellerinin hata ve adalet incelemesini yaptı. Bu rapordaki 6.5, 7.2, 7.3, 9.1 (kendi satırları), 9.3 ve 10.1 bölümlerinin metinlerini yazdı. Ortak veri hazırlığı ve değerlendirme kodunu (`src/`) Efe Çengel'den hazır aldı.
 
 ## 6.5 Öznitelik seçimi: gömülü (ağaç tabanlı önem)
 
