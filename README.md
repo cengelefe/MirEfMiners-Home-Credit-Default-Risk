@@ -6,7 +6,7 @@ Veri Madenciliği (FET445) final projesi · İstanbul Topkapı Üniversitesi · 
 
 Kredi geçmişi sınırlı bir başvuranı değerlendiren kurum, kişinin borcunu nasıl ödediğini çoğu zaman göremez. Bu projede 307.511 kredi başvurusu üzerinde yedi sınıflandırma modelini ve iki öznitelik seçim yöntemini aynı koşullarda karşılaştırdık.
 
-[Sunum videosu](https://youtu.be/b27PdgKttEo) · [Rapor (PDF)](reports/MirEfMiners_FET445_ProjectReport.pdf) · [Proje önerisi](reports/MirEfMiners_FET445_ProjectOutline.pdf) · [Veri sözlüğü](reports/MirEfMiners_FET445_DataDictionary.md)
+[Sunum videosu](https://youtu.be/b27PdgKttEo) · [Sunum (PowerPoint)](MirEfMiners_FET445_Presentation.pptx) · [Rapor (PDF)](reports/MirEfMiners_FET445_ProjectReport.pdf) · [Proje önerisi](reports/MirEfMiners_FET445_ProjectOutline.pdf) · [Veri sözlüğü](reports/MirEfMiners_FET445_DataDictionary.md)
 
 ## Sonuçlar
 
@@ -82,6 +82,7 @@ Süreler 12 çekirdekli Intel Core i5-13500H ve 16 GB RAM ile ölçüldü. Çık
 ## Depo yapısı
 
 ```text
+├── MirEfMiners_FET445_Presentation.pptx     PowerPoint sunumu
 ├── MirEfMiners_FET445_Presentation.mp4      Sunum videosu
 ├── notebooks/                               EDA ve üyelerin modelleme notebook'ları
 ├── src/                                     Ortak kod: veri, ön işleme, değerlendirme, grafikler
@@ -100,4 +101,4 @@ Süreler 12 çekirdekli Intel Core i5-13500H ve 16 GB RAM ile ölçüldü. Çık
 
 ## Veri
 
-[Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk), Home Credit Group, Kaggle, 2018. Yalnızca ana tabloyu (`application_train.csv`, 307.511 satır, 122 sütun) kullandık. Veri depoda yer almaz; indirmek için Kaggle hesabı ve yarışma kurallarının kabulü gerekir.
+[Home Credit Default Risk](https://www.kaggle.com/competitions/home-credit-default-risk), Home Credit Group, Kaggle, 2018. Yalnızca ana tabloyu (`application_train.csv`, 307.511 satır, 122 sütun) kullandık. Yarışma kuralları (madde 7.B) verinin yeniden dağıtılmasına izin vermediği için veri depoda yer almaz. İndirmek için Kaggle hesabı ve yarışma kurallarının kabulü gerekir; adımlar [data/README.md](data/README.md) dosyasında.
